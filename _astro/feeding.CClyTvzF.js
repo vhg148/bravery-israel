@@ -1,0 +1,1 @@
+function e(e,t){let n=e.filter(([,e])=>e!==null);if(t<n[0][0]||t>n.at(-1)[0])return null;let r=n.findIndex(([e])=>e>=t);if(n[r][0]===t)return n[r][1];let[i,a]=n[r-1],[o,s]=n[r];return a+(t-i)/(o-i)*(s-a)}export{e as t};

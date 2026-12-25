@@ -1,0 +1,32 @@
+{
+ "salmon": {
+  "aspect": 1.7172,
+  "header": 0.1429,
+  "shoulder": 0.3024,
+  "gusset": 0.1644
+ },
+ "chicken": {
+  "aspect": 1.7173,
+  "header": 0.1426,
+  "shoulder": 0.3019,
+  "gusset": 0.1643
+ },
+ "lamb": {
+  "aspect": 1.7161,
+  "header": 0.1437,
+  "shoulder": 0.3034,
+  "gusset": 0.1646
+ },
+ "iberian-pork": {
+  "aspect": 1.7174,
+  "header": 0.1443,
+  "shoulder": 0.3035,
+  "gusset": 0.1642
+ },
+ "herring": {
+  "aspect": 1.7143,
+  "header": 0.149,
+  "shoulder": 0.3089,
+  "gusset": 0.1645
+ }
+}
